@@ -207,7 +207,7 @@ Pakistan_Ecommerce_Sales_Analysis/
 │   └── [Your_Dashboard.pbix]
 │
 ├── images/
-│   └── dashboard.png
+│   └── all images in the readme shown.
 │
 └── README.md
 ```
