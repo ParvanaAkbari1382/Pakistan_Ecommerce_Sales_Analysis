@@ -46,49 +46,110 @@ The cleaning process included:
 
 After cleaning, approximately 584,524 records remained for analysis.
 
-## 5. Business Questions and Excel Analysis
+## 5. Excel Analysis: Business Questions and Findings
 
-Five business questions were explored using Excel PivotTables and charts.
+Excel and Power Query were used to clean, transform, and analyze the dataset. PivotTables and charts were created to investigate five business questions.
 
-### Question 1: Seasonal Trends
+### 5.1 Seasonal Trends
 
 **Business Question:** How do order volume and revenue change month by month, and are there seasonal spikes?
 
-Analysis:
+**Analysis Performed:**
 - Monthly Order Trends
 - Monthly Revenue Trends
 
-### Question 2: Category Performance
+**Visual Evidence:**
+
+
+![Monthly Order Trends](images/seasonal_trend1.png)
+
+
+
+![Monthly Revenue Trends](images/seasonal_trend2.png)
+
+**Key Findings:**
+- Monthly Order Trends: Order volume shows a strong seasonal pattern, with November consistently recording the highest activity. Orders peaked at approximately 56,000 in November 2016 and 58,000 in November 2017. Additional increases were observed in March 2018 (~35,000) and May 2017–2018 (~20,000), indicating recurring periods of higher customer demand.
+
+- Monthly Revenue Trends: Revenue demonstrates significant growth, with November 2017 recording the highest monthly revenue of Rs. 799,579K, nearly three times the November 2016 figure of Rs. 268,305K. Revenue also remained relatively strong in 2018, reaching Rs. 420,142K in March and Rs. 459,224K in May, suggesting sustained revenue performance beyond the November peak.
+
+Why this is better: It uses analytical language such as seasonal pattern, order volume, customer demand, revenue growth, and sustained performance while keeping the findings objective and supported by your data.
+
+### 5.2 Category Performance
 
 **Business Question:** Which product categories generate the most revenue, and which have the highest cancellation rates?
 
-Analysis:
+**Analysis Performed:**
 - Revenue by Product Category
 - Cancellation Rate by Product Category
 
-### Question 3: Discount Effect
+**Visual Evidence:**
+
+![Revenue by Product Category](images/category_performance1.png)
+
+![Cancellation Rate by Product Category](images/category_performance2.png)
+
+**Key Findings:**
+- Revenue by Product Category: Mobiles & Tablets is the leading revenue-generating category, contributing approximately Rs. 2,500,000K in total sales. Appliances (~Rs. 650,000K) and Entertainment (~Rs. 530,000K) rank second and third, respectively. In contrast, School & Education and Books contribute minimal revenue, highlighting a significant difference in sales performance across product categories.
+
+- Cancellation Rate by Product Category: The Others category records the highest cancellation rate at approximately 64%, followed by Entertainment (~48%), Mobiles & Tablets (~47%), Computing (~43%), and Appliances (~41%). Books (~15%) and School & Education (~19%) have the lowest cancellation rates, indicating comparatively fewer cancelled orders in these categories.
+
+### 5.3 Discount Effect
 
 **Business Question:** Does a higher discount lead to more orders, and which categories are more responsive to discounts?
 
-Analysis:
+**Analysis Performed:**
 - Orders by Discount Level
 - Average Discount Rate by Product Category
 
-### Question 4: Order Status Breakdown
+**Visual Evidence:**
+
+![Orders by Discount Level](images/discount_effect1.png)
+
+![Average Discount Rate by Product Category](images/discount_effect2.png)
+
+**Key Findings:**
+
+- Orders by Discount Level: Orders are heavily concentrated in the Above 50% discount category, which records a value of approximately 5.6, significantly exceeding all other discount tiers. Lower discount ranges (1–10% to 41–50%) remain below 0.5, indicating a strong concentration of orders in the highest discount bracket.
+
+- Average Discount Rate by Product Category: Superstore records the highest average discount rate at approximately 1.13 (113%), followed by School & Education and Kids & Baby at around 0.56–0.57. Books has the lowest average discount rate at approximately 0.03 (3%), highlighting substantial variation in discount distribution across product categories.
+
+### 5.4 Order Status Breakdown
 
 **Business Question:** What percentage of orders are completed, canceled, refunded, or in other statuses?
 
-Analysis:
+**Analysis Performed:**
 - Order Status Distribution
 - Order Status Distribution by Product Category
 
-### Question 5: Price Segment Analysis
+**Visual Evidence:**
+
+![Order Status Distribution](images/order_status1.png)
+
+![Order Status by Category](images/order_status2.png)
+
+**Key Findings:**
+- Order Status Distribution: Only 42% of orders are completed, while 36% are cancelled and 12% are refunded. The remaining orders are primarily in the received status (~9%), with negligible percentages across other statuses. This indicates that a substantial proportion of orders do not reach successful completion, highlighting potential issues in the order fulfilment process.
+
+- Order Status Distribution by Product Category: Soghaat records the highest completion rate at approximately 62%, indicating comparatively stronger order fulfilment performance. In contrast, Others has the highest cancellation rate (~64%), the lowest completion rate (~10%), and the largest received share (~21%), suggesting potential fulfilment and customer order-management challenges within this category.
+
+### 5.5 Price Segment Analysis
 
 **Business Question:** Do cheaper products sell more, or do expensive products generate more revenue?
 
-Analysis:
+**Analysis Performed:**
 - Orders by Price Segment
 - Revenue by Price Segment
+
+**Visual Evidence:**
+
+![Orders by Price Segment](images/price_segments1.png)
+
+![Revenue by Price Segment](images/price_segments2.png)
+
+**Key Findings:**
+- Orders by Price Segment: Order volume is concentrated in the lower-priced segments, with Budget (Rs. 501–2K) recording approximately 154K orders and Low Price (Rs. 1–500) contributing around 124K orders. Premium (Rs. 10K–50K) follows with approximately 88K orders, while Very High (Rs. 50K+) accounts for only 14K orders. Zero/Free purchases contribute a negligible share of total orders, indicating stronger demand for lower-priced products.
+
+- Revenue by Price Segment: Despite lower order volumes, Premium (Rs. 10K–50K) generates the highest revenue at approximately Rs. 2,000,000K, followed by Very High (Rs. 50K+) at around Rs. 1,400,000K. In comparison, Budget and Low Price segments generate approximately Rs. 500,000K and Rs. 300,000K, respectively. This highlights the greater revenue contribution of higher-priced products despite their lower sales volume.
 
 ## 6. Power BI Interactive Dashboard
 
@@ -127,27 +188,12 @@ The dashboard contains the following visualizations:
 
 ### Dashboard Preview
 
-**Insert your Power BI dashboard screenshot below.**
 
-Save the screenshot in the repository's `images` folder using this filename:
-
-`dashboard.png`
-
-Then insert it here:
 
 ![Pakistan E-Commerce Sales Dashboard](images/dashboard.png)
 
-## 7. Project Workflow
 
-The project followed these steps:
-
-1. Collected the e-commerce dataset from Kaggle.
-2. Cleaned and transformed the data using Excel Power Query.
-3. Explored the dataset and answered five business questions using Excel PivotTables and charts.
-4. Used the prepared data to develop an interactive Power BI dashboard.
-5. Presented the sales analysis through KPIs, visualizations, and interactive filters.
-
-## 8. Repository Structure
+## 7. Repository Structure
 
 The repository is organized as follows:
 
@@ -168,17 +214,11 @@ Pakistan_Ecommerce_Sales_Analysis/
 
 *Replace the placeholder filenames with the actual filenames in your repository.*
 
-## 9. Project Files
-
-- **Excel Workbook:** Contains the cleaned data workflow, PivotTables, and analysis charts.
-- **Power BI File:** Contains the interactive sales dashboard.
-- **Dashboard Screenshot:** Provides a preview of the final dashboard.
-
-## 10. Author
+## 8. Author
 
 **Parvana Akbari**
 
-GitHub: [Your GitHub Profile](https://github.com/ParvanaAkbari1382)
+GitHub: [Parvana Akbari](https://github.com/ParvanaAkbari1382)
 
 ---
 
